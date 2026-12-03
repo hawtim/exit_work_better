@@ -1,0 +1,1 @@
+{"buildCommand":"python3 -m pip install -r site/requirements.txt && python3 site/build.py","outputDirectory":"dist","framework":null,"cleanUrls":false}
