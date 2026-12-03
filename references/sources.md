@@ -146,3 +146,7 @@ Sonnentag, S. & Fritz, C. (2007). [The Recovery Experience Questionnaire](https:
 ## B07 · 喻颖正（老喻）《人生算法：用概率思维做好决策》
 
 本章参考该书的九段心法及思想归纳（未核对原书全文）。职业转换案例、实验记录和流程图为本项目独立整理，不是原文引述。关联：[第11章](../docs/11-life-algorithm.md)、[实验记录模板](../templates/life-experiment.md)。
+
+<a id="l15"></a>
+## L15 · 一次性解除补偿个税税率与申报
+[个人所得税法（税务总局）](https://www.chinatax.gov.cn/n810219/n810744/n3752930/n3752974/c3970366/content.html)，综合所得税率表一；[国家税务总局扣缴申报管理办法解读（含税率和速算扣除数）](https://www.chinatax.gov.cn/n810341/n810760/c3959585/content.html)；[江苏税务2025年10月9日答复](https://gtm-cn-2r42yzjvn0s.jiangsu.chinatax.gov.cn/art/2025/10/9/art_16876_5641.html)重申财税〔2018〕164号第五条。税率使用年度表，不使用月度表。政策核对日期：2026-12-03。见[补偿个税](../docs/03-exit-paths.md#tax)。

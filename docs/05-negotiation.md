@@ -133,3 +133,6 @@ HR 可能需要同时控制预算、完成组织调整、减少纠纷并保证�
 用[签署及离职清单](../checklists/exit-day.md)逐项核对，离开后转入保障和现金流管理。
 
 延伸阅读：[相关章节](06-social-security.md#s01)。
+
+
+签署前也可以要求薪酬团队提供一次性解除补偿的免税额度、收入分类及预计代扣金额，与[离职补偿个税](03-exit-paths.md#tax)和[计算器](../calculators/compensation.md)核对。
