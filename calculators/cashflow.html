@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>离职现金流计算器</title><style>body{font:16px/1.7 system-ui,sans-serif;max-width:780px;margin:32px auto;padding:0 20px;color:#202b36;background:#fff}h1{line-height:1.2}label{display:block;margin:8px 0}input{display:block;padding:8px;border:1px solid #aaa;border-radius:4px;width:95%;font:inherit}section{border:1px solid #ccd3da;padding:16px;border-radius:8px;margin:20px 0}button{font:inherit;padding:8px 15px}small{color:#555}output{display:block;font-weight:600;white-space:pre-line}</style></head><body><h1>离职现金流计算器</h1><p>人民币示例。仅按固定支出和限期失业金估算，不考虑投资回报。已到账补偿与现有现金不得重复计算；未来债务及应急资金在开始时保守扣除。</p><form id="f">
+<label>现有可动用现金<input id="cash" type="number" min="0" step="any" value="300000" required></label>
+<label>未计入现金的已到账税后补偿<input id="comp" type="number" min="0" step="any" value="0" required></label>
+<label>月生活支出（含每月利息及必要固定费用）<input id="month" type="number" min="1" step="any" value="5000" required></label>
+<label>年度额外费用（保险等）<input id="annual" type="number" min="0" step="any" value="12000" required></label>
+<label>预留债务本金与一次性支出<input id="debt" type="number" min="0" step="any" value="50000" required></label>
+<label>独立应急储备<input id="reserve" type="number" min="0" step="any" value="20000" required></label>
+<label>每月失业金（未确认资格填0）<input id="benefit" type="number" min="0" step="any" value="0" required></label>
+<label>领取月数<input id="duration" type="number" min="0" step="1" value="0" required></label>
+<button>计算</button></form><section><output id="out" aria-live="polite"></output></section><p><small>结果为简化估算，年度支出按月摊销，失业金按月末到账；不等于逐月真实资金可用性。请另做压力测试及真实还款日历。</small></p><p><a href="../templates/cashflow.md">逐月预算模板</a> · <a href="../docs/07-cashflow.md">现金流章节</a> · <a href="../README.md">总目录</a></p><script>
+const get=id=>document.getElementById(id);const num=id=>Number(get(id).value);const fmt=n=>n.toLocaleString('zh-CN',{maximumFractionDigits:0});
+function calc(){if(!get('f').reportValidity())return;const start=num('cash')+num('comp')-num('debt')-num('reserve'),cost=num('month')+num('annual')/12,b=num('benefit'),d=Math.floor(num('duration'));const need=Math.max(0,cost*36-b*Math.min(d,36));let balance=start;let m=0;while(m<1200&&balance>=0){const next=balance-cost+(m<d?b:0);if(next<0)break;balance=next;m++;}const deficit=start<0?'\n警告：初始现金已不足以覆盖预留债务和应急储备。':'';get('out').textContent='预留后现金：¥'+fmt(start)+'\n每月平均支出：¥'+fmt(cost)+'\n可覆盖完整月数：'+(m===1200?'至少1200':m)+'\n36个月所需净支出：¥'+fmt(need)+'\n36个月后估算剩余：¥'+fmt(start-cost*36+b*Math.min(d,36))+deficit;}
+get('f').addEventListener('submit',e=>{e.preventDefault();calc()});calc();
+</script></body></html>
