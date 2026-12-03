@@ -1,7 +1,7 @@
 /* Optional analytics: basic consent mode, no form values or search text. */
 (() => {
   'use strict';
-  const ID = 'GTM-KMRN4XQF';
+  const ID = 'G-3YKQN491FW';
   const KEY = 'ewb-analytics-consent-v1';
   const $ = id => document.getElementById(id);
   const notice = $('analytics-notice');
@@ -24,10 +24,17 @@
     enabled = true;
     loaded = true;
     gtag('consent', 'update', consent(true));
-    window.dataLayer.push({'gtm.start': Date.now(), event: 'gtm.js'});
+    gtag('js', new Date());
+    // Explicit destination; no second GTM container or automatic duplicate page_view.
+    gtag('config', ID, {
+      send_page_view: true,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      page_location: location.origin + location.pathname
+    });
     const script = document.createElement('script');
     script.async = true;
-    script.src = 'https://www.googletagmanager.com/gtm.js?id=' + ID;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
     document.head.appendChild(script);
   }
   function save(value) {
@@ -42,7 +49,7 @@
     if (loaded) {
       enabled = false;
       gtag('consent', 'update', consent(false));
-      // Removing a script cannot undo its execution. Reload without GTM.
+      // Removing a script cannot undo its execution. Reload without Google Analytics.
       location.reload();
     }
   });
@@ -57,10 +64,10 @@
   const calculatorTypes = new Set(['compensation','tax','cashflow']);
   window.ewbTrack = (name, detail) => {
     if (!enabled || !eventNames.has(name)) return;
-    const event = {event: name};
+    const event = {send_to: ID};
     if ((name === 'calculator_start' || name === 'calculator_complete') && calculatorTypes.has(detail)) event.calculator_type = detail;
     if (name === 'scroll_depth' && [25,50,75,90].includes(detail)) event.percent_scrolled = detail;
-    window.dataLayer.push(event);
+    gtag('event', name, event);
   };
 
   const started = new Set();
