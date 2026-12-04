@@ -4,7 +4,7 @@ Exit Work Better
 
 这是一份面向中国大陆职场人士、尤其是互联网从业者的离职手册。内容从离职前的准备、补偿谈判和社保手续，到离职后的现金流、求职、创业和 Gap。也讨论 AI 时代的职业变化，以及在方向不明确时如何做决定。
 
-版本：v0.4 · 2026-12-03
+版本：v0.5 · 2026-12-04
 
 ## 先看哪里
 
@@ -12,6 +12,7 @@ Exit Work Better
 - 正考虑离职：[离职决策](docs/02-exit-decision.md) · [离职方式](docs/03-exit-paths.md) · [离职前清单](checklists/before.md)。
 - 已经离职：[手续与社保](docs/06-social-security.md) · [现金流计算器](calculators/cashflow.html)（下载后用浏览器打开）· [离职后清单](checklists/after.md)。
 - 准备 Gap 或旅居：[签证与全球出行](research/gap-visa-strategy.md) · [Gap 规划](templates/gap.md)。
+- 考虑海外工作、留学或长期居留：[海外发展路线](research/overseas-pathways.md)。
 - 考虑职业转型或独立工作：[AI 时代财富与职业选择](research/wealth-ai-swe.md) · [收入机会](docs/10-independence.md#s08)。
 - 还没有想好下一步：[面对不确定性的决策方法](docs/11-life-algorithm.md)。
 
@@ -32,6 +33,7 @@ Exit Work Better
 ## 专题
 
 - [在职办签证、免签分类及第三国通行便利](research/gap-visa-strategy.md)
+- [海外发展路线：直接务工、留学后工作与移民](research/overseas-pathways.md)
 - [出国务工：收入、工时与实际结余](research/overseas-work.md)
 - [财富路径、AI 产业周期与软件工程师的下一步](research/wealth-ai-swe.md)
 - [城市生活成本比较模板](research/city-costs.md)

@@ -150,3 +150,54 @@ Sonnentag, S. & Fritz, C. (2007). [The Recovery Experience Questionnaire](https:
 <a id="l15"></a>
 ## L15 · 一次性解除补偿个税税率与申报
 [个人所得税法（税务总局）](https://www.chinatax.gov.cn/n810219/n810744/n3752930/n3752974/c3970366/content.html)，综合所得税率表一；[国家税务总局扣缴申报管理办法解读（含税率和速算扣除数）](https://www.chinatax.gov.cn/n810341/n810760/c3959585/content.html)；[江苏税务2025年10月9日答复](https://gtm-cn-2r42yzjvn0s.jiangsu.chinatax.gov.cn/art/2025/10/9/art_16876_5641.html)重申财税〔2018〕164号第五条。税率使用年度表，不使用月度表。政策核对日期：2026-12-03。见[补偿个税](../docs/03-exit-paths.md#tax)。
+
+
+海外发展路线新增政策来源，核验日期：2026-12-04。以下链接为目的地政府或官方移民机构页面；政策可能更新，申请时应重新核对。
+
+<a id="o01"></a>
+## O01 · 加拿大 Express Entry 综合排名系统（CRS）
+[IRCC：Comprehensive Ranking System (CRS) criteria](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html)。年龄积分在 20–29 岁达到最高档，之后逐年下降；具体分值取决于是否有配偶随行及申请时规则。CRS 排名与各项目的基础资格条件应分别核对。
+
+<a id="o02"></a>
+## O02 · 加拿大毕业后工作许可（PGWP）
+[IRCC：Post-graduation work permit — Who can apply](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html)。合资格 DLI、课程长度、全日制学习、申请期限、语言和部分课程领域要求均可能影响资格；不是所有学校和课程都可申请 PGWP。
+
+<a id="o03"></a>
+## O03 · 澳大利亚技术移民 189 / 190 / 491 / 191
+[189 Skilled Independent](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189)；[190 Skilled Nominated](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190)；[491 Skilled Work Regional (Provisional)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491)；[191 Permanent Residence (Skilled Regional)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-regional-191)。189、190为永久签证类别；491为临时偏远地区签证，满足规定条件后可研究 191 永久居留。邀请、职业、州提名、技能评估及收入/合规要求应分别核对。
+
+<a id="o04"></a>
+## O04 · 澳大利亚毕业生工作签证（485）
+[Department of Home Affairs：Temporary Graduate visa (subclass 485)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485)。通常申请年龄为 35 岁或以下，存在例外；课程、签证历史、申请类别和其他条件也会影响资格。
+
+<a id="o05"></a>
+## O05 · 德国机会卡（Opportunity Card）
+[Make it in Germany：Opportunity Card — Requirements and Points System](https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search)。认可资格路径或积分路径、语言、年龄、工作经验及资金证明要求；机会卡初次最长通常为一年，求职期间可按规定每周兼职最多 20 小时。
+
+<a id="o06"></a>
+## O06 · 德国技术人才、EU Blue Card 与毕业后求职
+[Make it in Germany：Work Visa for Qualified Professionals](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/qualified-professionals)；[EU Blue Card](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card)；[Settlement Permit](https://www.make-it-in-germany.com/en/arriving-living/long-term/settlement-permit)；[Prospects After Graduation](https://www.make-it-in-germany.com/en/study-vocational-training/studying-in-germany/prospects-after)。德国高校毕业生可申请最长 18 个月求职居留；EU Blue Card 持有人满足就业、养老保险缴费、语言和其他条件后，可按规定申请 Settlement Permit。
+
+<a id="o07"></a>
+## O07 · 英国 Graduate 与 Skilled Worker
+[GOV.UK：Graduate visa](https://www.gov.uk/graduate-visa)；[GOV.UK：Skilled Worker visa](https://www.gov.uk/skilled-worker-visa)。Graduate visa 通常在 2026-12-31 前申请为 2 年，2027-01-01 起申请为 18 个月，博士或其他博士级资格为 3 年；Skilled Worker 需要获批雇主、担保证明、合资格职位、相应薪资和英语要求。
+
+<a id="o08"></a>
+## O08 · 新西兰中国打工度假签证
+[Immigration New Zealand：China Working Holiday Visa](https://www.immigration.govt.nz/visas/china-working-holiday-visa/)。申请年龄 18–30 岁，每年 1,000 个名额，最长停留 12 个月；2026-12-04 查询时官方页面显示该年度名额已关闭。年龄、资金、保险、学历、英语、雇主工作时长和临时工作限制以申请时页面为准。
+
+<a id="o09"></a>
+## O09 · 新西兰技术移民居民签证（SMC）
+[Immigration New Zealand：Skilled Migrant Category Resident Visa](https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/)。申请年龄 55 岁或以下，需符合认可雇主技术工作/Offer、6 个技术移民积分、英语、健康和品格等条件。居民签证持有满 2 年后，在符合条件时可申请 Permanent Resident Visa。
+
+<a id="o10"></a>
+## O10 · 新加坡 Employment Pass（EP）
+[Ministry of Manpower：Eligibility for Employment Pass](https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility)；[Key facts on Employment Pass](https://www.mom.gov.sg/passes-and-permits/employment-pass/key-facts)。EP 有按年龄和行业调整的 qualifying salary，并在适用情况下需要通过 COMPASS；通常由雇主或指定就业代理为候选人申请。薪资门槛和 COMPASS 细则会更新。
+
+<a id="o11"></a>
+## O11 · 日本工作类在留资格
+[Immigration Services Agency：Engineer / Specialist in Humanities / International Services](https://www.moj.go.jp/isa/applications/status/gijinkoku.html?hl=enVisit)；[Clarification of Engineer / Specialist in Humanities / International Services](https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan69.html?hl=en&lang=co)；[Status of Residence List](https://www.moj.go.jp/isa/content/930004452.pdf)。不同在留资格对工作内容、与日本机构的合同、学历/经验、技能考试及日语能力要求不同，应按实际岗位选择类别。
+
+<a id="o12"></a>
+## O12 · 中华人民共和国国籍法
+[国家移民管理局：中华人民共和国国籍法](https://www.nia.gov.cn/n741440/n741547/c1013967/content.html)。第三条规定中国不承认中国公民具有双重国籍；第九条规定，定居外国的中国公民自愿加入或取得外国国籍的，即自动丧失中国国籍。国籍认定应结合个人事实和主管机关意见，PR 不等同外国国籍。
