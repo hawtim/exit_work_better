@@ -201,3 +201,14 @@ Sonnentag, S. & Fritz, C. (2007). [The Recovery Experience Questionnaire](https:
 <a id="o12"></a>
 ## O12 · 中华人民共和国国籍法
 [国家移民管理局：中华人民共和国国籍法](https://www.nia.gov.cn/n741440/n741547/c1013967/content.html)。第三条规定中国不承认中国公民具有双重国籍；第九条规定，定居外国的中国公民自愿加入或取得外国国籍的，即自动丧失中国国籍。国籍认定应结合个人事实和主管机关意见，PR 不等同外国国籍。
+
+
+<a id="t01"></a>
+## T01 · 国际旅行月历（2027）
+
+[@visafreeworld](https://x.com/visafreeworld)，《Where to travel in 2027》，[原发布图片链接](https://t.co/BsWMGPijFg)。2026-12-06 整理；图表按原图的 72 个建议重排，未核实转载授权。相对当地消费不含国际机票；原图参考 Guidese Trip Cost Index 2026 (CC BY 4.0) 和 Budget Your Trip。另见[国际旅行月历](../research/gap-visa-strategy.md#travel-calendar)。
+
+<a id="t02"></a>
+## T02 · 国内旅行月历与路线资料
+
+[去哪儿：国内十二个月目的地](https://travelnews.qunar.com/qa_strategy/zhongguo-12-months-travel-destination-recommendation)；[全年旅行指南](https://jiaverse.cn/travel/)（检索摘要，未打开全文）；[中国天气网：2026 春日赏花地图](https://news.weather.com.cn/2026/03/4537736.shtml)；[文旅部与国家林草局：14 条特色生态旅游线路](https://www.mct.gov.cn/preview/whzx/bnsj/zykfs/202409/t20240930_955565.html)；[Westour](https://www.westour.cn/)。2026-12-06 检索。资料用于规划参考，天气、开放、价格和道路情况出行前复核。见[国内旅行资料](../research/gap-visa-strategy.md#domestic-travel)。

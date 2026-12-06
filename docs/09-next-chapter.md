@@ -42,6 +42,8 @@ Gap 可以用于休整、照护、探索或旅行；不等于永久退出职场�
 
 ### Gap 的全球出行准备
 
+不知道什么季节去哪，可以先看[2027 国际旅行月历](../research/gap-visa-strategy.md#travel-calendar)，按月份、当地消费和体验筛选；国内旅行另见[全年路线资料](../research/gap-visa-strategy.md#domestic-travel)。
+
 如果打算 Gap 期间出国旅行，在职时办好日、韩、美、加等多年签证会方便不少。符合条件的有效澳签也可以配合 NZeTA 用于澳新联游。
 
 完整的[签证与全球出行专题](../research/gap-visa-strategy.md)包含在职准备时间表、免签分类、多年访客签证及第三国通行条件。旅行费用可以在现金流表里单独列出。若考虑海外就业、留学或长期居留，旅游签证并不能替代相应许可，另见[海外发展路线](../research/overseas-pathways.md)。
