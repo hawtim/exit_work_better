@@ -212,3 +212,8 @@ Sonnentag, S. & Fritz, C. (2007). [The Recovery Experience Questionnaire](https:
 ## T02 · 国内旅行月历与路线资料
 
 [去哪儿：国内十二个月目的地](https://travelnews.qunar.com/qa_strategy/zhongguo-12-months-travel-destination-recommendation)；[全年旅行指南](https://jiaverse.cn/travel/)（检索摘要，未打开全文）；[中国天气网：2026 春日赏花地图](https://news.weather.com.cn/2026/03/4537736.shtml)；[文旅部与国家林草局：14 条特色生态旅游线路](https://www.mct.gov.cn/preview/whzx/bnsj/zykfs/202409/t20240930_955565.html)；[Westour](https://www.westour.cn/)。2026-12-06 检索。资料用于规划参考，天气、开放、价格和道路情况出行前复核。见[国内旅行资料](../research/gap-visa-strategy.md#domestic-travel)。
+
+<a id="o13"></a>
+## O13 · 澳大利亚打工度假签证（462）
+
+[澳大利亚内政部：首次 Work and Holiday visa (subclass 462)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/first-work-holiday-462)；[签证预申请抽签流程](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-work-and-holiday-subclass-462-visa-pre-application-process)。18–30 岁（含）；中国大陆护照首次申请人须参加抽签并获选，同时满足相应签证条件。核验日期：2026-12-08。
