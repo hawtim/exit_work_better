@@ -249,3 +249,25 @@ Sonnentag, S. & Fritz, C. (2007). [The Recovery Experience Questionnaire](https:
 [外交部领事服务网：领事认证（附加证明书）简介](https://cs.mfa.gov.cn/zggmcgx/lsrz/jj/)；[外交部：外国对办理附加证明书的文书有何要求](https://cs.mfa.gov.cn/zggmcg/fjzms/cjwd/202310/t20231020_11164569.shtml)。适用《公约》的文书认证与不适用情形分别处理；接收机构可能另有文件、翻译及内容要求。
 
 O14–O19 材料规则及官方页面核对日期：2026-12-08。日常维护周期为本指南整理建议，并非各国强制要求。
+
+<a id="o20"></a>
+## O20 · 日本高度人才积分制（HSP）
+
+[日本出入国在留管理厅：积分制说明](https://www.moj.go.jp/isa/applications/resources/newimmiact_3_system_index.html)；[官方积分计算表入口](https://www.moj.go.jp/isa/applications/resources/newimmiact_3_evaluate_index.html)；[Q&A](https://www.moj.go.jp/isa/applications/resources/newimmiact_3_qa.html)；[优遇措施](https://www.moj.go.jp/isa/applications/resources/newimmiact_3_preferential_index.html)。70分为积分制基本门槛，70分和80分的永住在留特例分别为3年、1年，需满足对应条件。
+
+<a id="o21"></a>
+## O21 · 日本永住许可及在留期间要求
+
+[日本入管厅：永住许可申请](https://www.moj.go.jp/isa/applications/procedures/eizyuu_00001.html)；[高度人才永住申请材料](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00131.html?hl=ja)；[2026年2月24日修订永住指南](https://www.moj.go.jp/isa/publications/materials/nyukan_nyukan50.html?hl=en)；[2026年10月1日公布的改订指南](https://www.moj.go.jp/isa/10_00279.html)。后者主要适用于2027年4月1日起的申请，部分收入规定提前适用；3年在留期间的过渡安排及其他条件以申请时官方说明为准。
+
+<a id="o22"></a>
+## O22 · 日本特别高度人才（J-Skip）
+
+[日本入管厅 J-Skip](https://www.moj.go.jp/isa/applications/resources/nyuukokukanri01_00009.html)；[JETRO 高度人才制度说明](https://www.jetro.go.jp/en/invest/setting_up/section2/page11.html)。学术研究或专业技术活动须硕士及以上或10年以上相关经验，同时年收入至少2,000万日元；经营管理活动须5年以上相关经验且年收入至少4,000万日元。符合特例可在连续居住满1年后申请永住。
+
+<a id="o23"></a>
+## O23 · 日本未来创造人才（J-Find）
+
+[日本入管厅 J-Find](https://www.moj.go.jp/isa/applications/status/designatedactivities51.html?hl=en)；[JETRO 政府支持项目](https://www.jetro.go.jp/en/invest/support_programs/incentive/)。指定大学、取得学位后5年以内及至少20万日元存款等条件；最长2年求职或创业准备。
+
+O20–O23：2026-12-08 核对官方检索摘要及 JETRO 资料；部分日本入管厅页面全文无法直接打开，具体申请时须复核完整政策及材料清单。

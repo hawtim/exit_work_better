@@ -45,3 +45,11 @@
 按目标机构要求由雇主或合资格签字人确认事实：Employee name; legal employer name and contact details; employment dates; job title(s); full-time / part-time and weekly hours; actual duties; salary and benefits if required; signatory name, position, signature and date. 推荐信用真实合作经历说明工作能力及表现，不应编造职责或代签。
 
 更多说明见[海外发展材料准备](../research/overseas-pathways.md#documents)。
+
+## 6. 日本高度人才路线的补充材料（如适用）
+
+- [ ] 按实际活动类别保存官方积分表及相关加分证据（学历、相关职历、收入、日语及资格等）。
+- [ ] 保存日本工作合同、历次报酬证明、在留记录及按期缴纳税费、养老与医保的证明。
+- [ ] 按永住特例记录相应历史时点的资格和积分；J-Find 另核对毕业院校名单、学位日期及资金证明。
+
+见[日本高度人才与永住路线](../research/overseas-pathways.md#japan-hsp)。
