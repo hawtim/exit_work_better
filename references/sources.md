@@ -217,3 +217,35 @@ Sonnentag, S. & Fritz, C. (2007). [The Recovery Experience Questionnaire](https:
 ## O13 · 澳大利亚打工度假签证（462）
 
 [澳大利亚内政部：首次 Work and Holiday visa (subclass 462)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/first-work-holiday-462)；[签证预申请抽签流程](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-work-and-holiday-subclass-462-visa-pre-application-process)。18–30 岁（含）；中国大陆护照首次申请人须参加抽签并获选，同时满足相应签证条件。核验日期：2026-12-08。
+
+<a id="o14"></a>
+## O14 · 学历、学位和成绩材料
+
+[学信网在线验证报告](https://www.chsi.com.cn/xlcx/bgcx.jsp)；[出国教育背景信息服务](https://www.chsi.com.cn/wssq/)；[高校成绩验证材料要求](https://www.chsi.com.cn/wssq/sqcl/dx.jsp)。原始成绩单、验证报告及机构直接传输等要求需分别核对。
+
+<a id="o15"></a>
+## O15 · 工作经历证明与申请材料
+
+[IRCC：Supporting documents](https://www.canada.ca/en/immigration-refugees-citizenship/services/application/common-supporting-documents.html)；[Express Entry documents](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents.html)；[Atlantic Immigration Program work experience](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/atlantic-immigration/how-to-immigrate/work-experience.html)。各项目所需经历信及辅助证据不同，工时和薪资等具体字段按项目核对。
+
+<a id="o16"></a>
+## O16 · 加拿大 Express Entry 材料有效期
+
+[语言成绩](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html)；[ECA 学历评估](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/education-assessment.html)；[无犯罪记录证明](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/police-certificates.html)。语言成绩须不足两年，ECA 须不足五年，当前居住国无犯罪证明一般须在递交前六个月内签发；具体适用时点及其他居住国规则以官方说明为准。
+
+<a id="o17"></a>
+## O17 · 英国工作与学生签证材料
+
+[Skilled Worker documents](https://www.gov.uk/skilled-worker-visa/documents-you-must-provide)；[Student visa documents](https://www.gov.uk/student-visa/documents-you-must-provide)；[Student visa financial evidence](https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants)。结核检测、无犯罪证明、CAS 与资金证明按具体签证和申请人情况核对。
+
+<a id="o18"></a>
+## O18 · 德国海外学历认可
+
+[Make it in Germany：Evaluation of foreign academic degrees](https://www.make-it-in-germany.com/en/visa-recognition/recognition/evaluation-academic-degrees)；[Recognition overview](https://www.make-it-in-germany.com/en/visa-recognition/recognition)。anabin 院校和学历记录、ZAB 学历可比性证明及职业资格认可的适用条件。
+
+<a id="o19"></a>
+## O19 · 中国涉外公文书认证与附加证明书
+
+[外交部领事服务网：领事认证（附加证明书）简介](https://cs.mfa.gov.cn/zggmcgx/lsrz/jj/)；[外交部：外国对办理附加证明书的文书有何要求](https://cs.mfa.gov.cn/zggmcg/fjzms/cjwd/202310/t20231020_11164569.shtml)。适用《公约》的文书认证与不适用情形分别处理；接收机构可能另有文件、翻译及内容要求。
+
+O14–O19 材料规则及官方页面核对日期：2026-12-08。日常维护周期为本指南整理建议，并非各国强制要求。
