@@ -65,4 +65,4 @@ Exit Work Better
 
 Markdown 为正文来源，Web 版通过 GitHub Actions 自动构建与部署。在线计算器在浏览器内完成计算，具体隐私说明见[网站隐私与广告说明](https://hawtim.github.io/exit_work_better/privacy.html)。
 
-[贡献与更新规范](CONTRIBUTING.md) · [本地预览与部署说明](site/DEPLOY.md)
+[贡献与更新规范](CONTRIBUTING.md) · [本地预览与部署说明](https://github.com/hawtim/exit_work_better/blob/main/site/DEPLOY.md)
