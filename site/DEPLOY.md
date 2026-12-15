@@ -49,3 +49,11 @@ Markdown 是唯一正文来源，构建目录 dist 不提交。
 验证：访问网站，允许统计，打开浏览器 Network 检查 gtag/js?id=G-3YKQN491FW 及 GA4 collect 请求；通过 Tag Assistant 调试，再到 GA4 实时报告确认页面浏览。拒绝统计时不应加载 Google tag。广告拦截、网络及拒绝同意会使统计少于真实访问数。
 
 CSP 仅为无广告 GA4 放行相应网络端点；不启用 unsafe-inline / unsafe-eval。其他营销标签或预览工具需要另行核对 CSP 和隐私要求。参考：https://developers.google.com/tag-platform/security/guides/consent 、https://developers.google.com/tag-platform/security/guides/csp 。
+
+## 站点维护
+
+- 正文继续在原有 Markdown 目录中编辑。新增章节沿用两位数字前缀，保留已有的显式锚点。首页和侧栏会按文件名排序，标题取自每篇文档的一级标题。
+- 首页的阶段入口、工具快捷链接和站点导航在 `site/layout.py` 中维护。版本信息仍读取根目录 README。计算器表单位于 `site/calculators.py`，计算逻辑位于 `site/static/calc.js`。
+- `site/build.py` 按二级、三级标题生成搜索条目。浏览器首次打开搜索时读取 `search.json`，请通过 HTTP 预览。按 ⌘ K 或 Ctrl K 打开搜索，使用方向键和回车选择结果。
+- `site/check.py` 会检查内部链接、重复 ID、章节锚点、首页目录和搜索索引覆盖情况。发布前再用手机和桌面浏览器检查目录、主题、清单和三个计算表单。
+- 统计许可入口位于页脚。清单勾选只在当前页面有效，不写入浏览器存储。
