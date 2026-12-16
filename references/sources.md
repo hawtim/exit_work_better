@@ -271,3 +271,11 @@ O14–O19 材料规则及官方页面核对日期：2026-12-08。日常维护周
 [日本入管厅 J-Find](https://www.moj.go.jp/isa/applications/status/designatedactivities51.html?hl=en)；[JETRO 政府支持项目](https://www.jetro.go.jp/en/invest/support_programs/incentive/)。指定大学、取得学位后5年以内及至少20万日元存款等条件；最长2年求职或创业准备。
 
 O20–O23：2026-12-08 核对官方检索摘要及 JETRO 资料；部分日本入管厅页面全文无法直接打开，具体申请时须复核完整政策及材料清单。
+
+<a id="b08"></a>
+
+## B08 · 美国大学专业就业与收入（2024 ACS）
+
+[纽约联储：The Labor Market for Recent College Graduates](https://www.newyorkfed.org/research/college-labor-market)，Outcomes by Major，2024 年 ACS，2026 年发布；早期职业阶段为 22–27 岁。部分数值交叉核对：[BigCat Deep Research：Choosing a Major](https://hub.cissychen.com/deep-research/choosing-a-major-deep.en.html)（检索摘要）、[RecentGrads 按专业就业统计](https://www.recentgrads.com/recent-grad-unemployment-by-major)（检索摘要）、[StatRanker](https://statranker.org/education-level/college-majors-with-the-highest-unemployment-rates-2026-ranking/)（检索摘要）及 [Is AI squeezing first jobs?](https://apps.lawrencewu.net/first-jobs/)（检索摘要）。原图署名 @GLBinvestor，题为 Will your degree leave you jobless?，未找到原发布链接或确认转载授权。仓库的中文 SVG 是依据所提供图表的点位进行近似转录、部分示例数值交叉核对后的参考重绘，不是原图或精确数据表；正式数据以纽约联储原表为准。核对日期：2026-12-16。
+
+见[选专业时的就业与收入参考图](../research/overseas-pathways.md#major-outcomes)。
