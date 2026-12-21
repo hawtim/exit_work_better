@@ -96,4 +96,4 @@
 
 ## 9.8 海外工作、留学与长期居留
 
-先对照[三条海外发展路线](../research/overseas-pathways.md)，核实年龄、学历、职业、语言、资金和家庭要求，再按[收入、工时和结余](../research/overseas-work.md)筛选目的地。短期旅行另查[访客签证](../research/gap-visa-strategy.md)。
+先对照[三条海外发展路线](../research/overseas-pathways.md)，核实年龄、学历、职业、语言、资金和家庭要求，再对照[30 国税后月薪与购买力](../research/overseas-work.md#purchasing-power)，估算每月能存下多少钱。短期旅行另查[访客签证](../research/gap-visa-strategy.md)。

@@ -279,3 +279,13 @@ O20–O23：2026-12-08 核对官方检索摘要及 JETRO 资料；部分日本�
 [纽约联储：The Labor Market for Recent College Graduates](https://www.newyorkfed.org/research/college-labor-market)，Outcomes by Major，2024 年 ACS，2026 年发布；早期职业阶段为 22–27 岁。部分数值交叉核对：[BigCat Deep Research：Choosing a Major](https://hub.cissychen.com/deep-research/choosing-a-major-deep.en.html)（检索摘要）、[RecentGrads 按专业就业统计](https://www.recentgrads.com/recent-grad-unemployment-by-major)（检索摘要）、[StatRanker](https://statranker.org/education-level/college-majors-with-the-highest-unemployment-rates-2026-ranking/)（检索摘要）及 [Is AI squeezing first jobs?](https://apps.lawrencewu.net/first-jobs/)（检索摘要）。原图署名 @GLBinvestor，题为 Will your degree leave you jobless?，未找到原发布链接或确认转载授权。仓库的中文 SVG 是依据所提供图表的点位进行近似转录、部分示例数值交叉核对后的参考重绘，不是原图或精确数据表；正式数据以纽约联储原表为准。核对日期：2026-12-16。
 
 见[选专业时的就业与收入参考图](../research/overseas-pathways.md#major-outcomes)。
+
+<a id="b09"></a>
+
+## B09 · 30 国税后月薪与购买力
+
+[对照图](../research/overseas-work.md#purchasing-power) · [下载逐国数据与来源（CSV）](../assets/net-pay-purchasing-power.csv)
+
+- 购买力门槛沿用 routuking 原图的 2025 年数据，按各行隐含汇率折算人民币。原图标注世界银行居民消费购买力平价和年均汇率，未逐项复核。
+- 税后月薪取自 [Numbeo](https://www.numbeo.com/cost-of-living/country_price_rankings?itemId=105) 2026 年 12 月更新的 30 国城市样本，未调整跨年物价变化。均值不能说明个人拿到这份工资的概率。
+- CSV 另附 20 国的 2025 年数据。[OECD《Taxing Wages 2026》表 6.26](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/04/taxing-wages-2026_d1f39986/3a5169ef-en.pdf#page=185) 按单身无子女、领取平均工资者估算税后年收入，除以 12 得到月收入。

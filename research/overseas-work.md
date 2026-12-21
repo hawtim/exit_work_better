@@ -2,7 +2,19 @@
 
 [海外发展路线](overseas-pathways.md) · [签证准备](../docs/04-preparation.md#s07) · [下一份工作](../docs/09-next-chapter.md#s06) · [来源](../references/sources.md#b02)
 
-## 图表参考
+<a id="purchasing-power"></a>
+
+## 在国外每月到手多少，相当于国内 1 万元？
+
+按图中样本，海外 29 国中有 **19 国**的平均税后月薪超过这一门槛，其中 **6 国**高出至少 50%。算自己的结余时，用目标岗位的到手工资减去当地实际开支。
+
+[![30 国税后月薪与购买力对照，绿色表示高于门槛，蓝色表示低于门槛](../assets/net-pay-purchasing-power.png)](../assets/net-pay-purchasing-power.png)
+
+[查看高清图](../assets/net-pay-purchasing-power.png) · [下载 30 国数据（CSV）](../assets/net-pay-purchasing-power.csv) · [数据来源与口径](../references/sources.md#b09)
+
+<a id="section-1"></a>
+
+## 各国年薪与每周工时
 
 ![原始图表：各国平均年薪与每周工时](../assets/work-hours-wages-original.webp)
 
@@ -40,15 +52,21 @@
 
 原图另列中国农村居民人均可支配收入 3,424 美元。该数字与员工年薪口径不同，表中未列。
 
+<a id="section-2"></a>
+
 ## 怎么读这张图
 
 用平均年薪和工时初筛目的地，再查当地同岗位的实际待遇。图中中国两类单位的工资和工时覆盖人群不同，OECD 两项指标的统计口径也有差异（[B03](../references/sources.md#b03)），直接相除无法准确比较时薪。
+
+<a id="section-3"></a>
 
 ## 到手后能剩多少
 
 1. 查同城市、同职业和相近资历的岗位，核对工资、工时、年假、保险和试用期。
 2. 从税后收入扣除房租、交通、餐饮、医保、家庭支出、签证和搬迁费。
 3. 假设失业，核实还能停留多久、能否换雇主，以及返程和家庭开支需要多少储备。
+
+<a id="section-4"></a>
 
 ## 工作许可
 

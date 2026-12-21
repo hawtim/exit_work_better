@@ -6,7 +6,7 @@ Exit Work Better
 
 写给中国大陆职场人的离职手册。离职前评估去留、准备材料、谈补偿。离职后办社保、算预算，再决定求职、独立工作、休整或出国。
 
-版本：v0.5 · 最近更新：2026-12-16
+版本：v0.5 · 最近更新：2026-12-21
 
 ## 先看哪里
 
@@ -39,7 +39,7 @@ Exit Work Better
   - [选专业：美国毕业生就业与收入参考图](research/overseas-pathways.md#major-outcomes)。
   - [日本高度人才 HSP / J-Skip 与永住快速通道](research/overseas-pathways.md#japan-hsp) · [J-Find 求职与创业准备](research/overseas-pathways.md#j-find)。
   - [工作经历、学历与财务证明](research/overseas-pathways.md#documents)
-- [海外工作能存下多少钱](research/overseas-work.md)
+- [海外工作能存下多少钱](research/overseas-work.md) · [30 国税后月薪与购买力对照](research/overseas-work.md#purchasing-power)
 - [AI 时代的收入与职业选择](research/wealth-ai-swe.md)
 - [城市生活成本比较表](research/city-costs.md)
 

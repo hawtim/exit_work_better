@@ -92,6 +92,14 @@ def render(src):
                 v = c.attrGet(attr)
                 if v:
                     c.attrSet(attr, link(src, v))
+                    url = urlsplit(v)
+                    if (
+                        attr == "href"
+                        and not url.scheme
+                        and not url.netloc
+                        and url.path.endswith(".csv")
+                    ):
+                        c.attrSet("download", posixpath.basename(url.path))
             if c.type == "image":
                 c.attrSet("loading", "lazy")
                 c.attrSet("decoding", "async")
