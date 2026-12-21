@@ -34,7 +34,7 @@ Exit Work Better
 
 ## 专题
 
-- [Gap 旅行与签证准备](research/gap-visa-strategy.md)：[国际旅行月历](research/gap-visa-strategy.md#travel-calendar) · [国内旅行路线资料](research/gap-visa-strategy.md#domestic-travel)。
+- [Gap 旅行与签证准备](research/gap-visa-strategy.md)：[国际旅行月历](research/gap-visa-strategy.md#travel-calendar) · [Gap 城市怎么选](research/gap-visa-strategy.md#city-value) · [国内旅行路线资料](research/gap-visa-strategy.md#domestic-travel)。
 - [海外工作、留学与长期居留](research/overseas-pathways.md)
   - [选专业：美国毕业生就业与收入参考图](research/overseas-pathways.md#major-outcomes)。
   - [日本高度人才 HSP / J-Skip 与永住快速通道](research/overseas-pathways.md#japan-hsp) · [J-Find 求职与创业准备](research/overseas-pathways.md#j-find)。

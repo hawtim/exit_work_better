@@ -162,11 +162,13 @@
 
 <a id="major-outcomes"></a>
 
-### 4.4 选专业时，比较就业率和实际收入
+### 4.4 选专业时，比较失业率与全职年薪中位数
 
-![美国大学专业的早期就业失业率与全职年薪中位数：依据原图重绘的中文参考图](../assets/us-graduate-major-outcomes-reference.svg)
+[![美国 73 个专业毕业生的失业率与全职年薪中位数，越靠左失业率越低，越靠上年薪越高](../assets/us-graduate-major-outcomes-original.webp)](../assets/us-graduate-major-outcomes-original.webp)
 
-图表来源：原图署名 @GLBinvestor，标题 *Will your degree leave you jobless?*，引用纽约联储 The Labor Market for Recent College Graduates 的 2024 年美国社区调查（ACS）数据，2026 年发布。原图覆盖 73 个专业、22–27 岁的早期职业阶段毕业生；横轴为失业率，纵轴为全职年薪中位数（对数刻度），总体参照为 4.2% 和 58,000 美元。本图是按原图点位估读并用部分可核对数据修正的中文参考重绘，不是原图，也不是精确数据表。[B08](../references/sources.md#b08)
+原图 *Will your degree leave you jobless?* 由 @GLBinvestor 署名，引用纽约联储发布的 2024 年美国社区调查（ACS）数据。图中比较 22–27 岁毕业生的失业率和全职年薪中位数（纵轴为对数刻度）。两条线交于全部专业的参考值，即失业率 4.2%、全职年薪中位数 58,000 美元。样本较小的专业之间，细微差距不宜用来排名。
+
+[查看原图](../assets/us-graduate-major-outcomes-original.webp) · [中文重绘版（点位为估读值）](../assets/us-graduate-major-outcomes-reference.svg) · [数据来源 B08](../references/sources.md#b08)
 
 | 专业（部分示例） | 失业率 | 早期年薪中位数 |
 | --- | ---: | ---: |

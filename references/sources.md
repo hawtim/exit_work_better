@@ -213,6 +213,11 @@ Sonnentag, S. & Fritz, C. (2007). [The Recovery Experience Questionnaire](https:
 
 [去哪儿：国内十二个月目的地](https://travelnews.qunar.com/qa_strategy/zhongguo-12-months-travel-destination-recommendation)；[全年旅行指南](https://jiaverse.cn/travel/)（检索摘要，未打开全文）；[中国天气网：2026 春日赏花地图](https://news.weather.com.cn/2026/03/4537736.shtml)；[文旅部与国家林草局：14 条特色生态旅游线路](https://www.mct.gov.cn/preview/whzx/bnsj/zykfs/202409/t20240930_955565.html)；[Westour](https://www.westour.cn/)。2026-12-06 检索。资料用于规划参考，天气、开放、价格和道路情况出行前复核。见[国内旅行资料](../research/gap-visa-strategy.md#domestic-travel)。
 
+<a id="t03"></a>
+## T03 · 旅行城市的花费与预期
+
+[The most overrated cities](../assets/gap-city-value-original.webp)，图内署名 @shokhkarim1212。城市位置和短评属作者个人观点，原始发布链接及转载授权未核实。见 [Gap 城市怎么选](../research/gap-visa-strategy.md#city-value)。
+
 <a id="o13"></a>
 ## O13 · 澳大利亚打工度假签证（462）
 
@@ -276,7 +281,7 @@ O20–O23：2026-12-08 核对官方检索摘要及 JETRO 资料；部分日本�
 
 ## B08 · 美国大学专业就业与收入（2024 ACS）
 
-[纽约联储：The Labor Market for Recent College Graduates](https://www.newyorkfed.org/research/college-labor-market)，Outcomes by Major，2024 年 ACS，2026 年发布；早期职业阶段为 22–27 岁。部分数值交叉核对：[BigCat Deep Research：Choosing a Major](https://hub.cissychen.com/deep-research/choosing-a-major-deep.en.html)（检索摘要）、[RecentGrads 按专业就业统计](https://www.recentgrads.com/recent-grad-unemployment-by-major)（检索摘要）、[StatRanker](https://statranker.org/education-level/college-majors-with-the-highest-unemployment-rates-2026-ranking/)（检索摘要）及 [Is AI squeezing first jobs?](https://apps.lawrencewu.net/first-jobs/)（检索摘要）。原图署名 @GLBinvestor，题为 Will your degree leave you jobless?，未找到原发布链接或确认转载授权。仓库的中文 SVG 是依据所提供图表的点位进行近似转录、部分示例数值交叉核对后的参考重绘，不是原图或精确数据表；正式数据以纽约联储原表为准。核对日期：2026-12-16。
+[纽约联储：The Labor Market for Recent College Graduates](https://www.newyorkfed.org/research/college-labor-market)，Outcomes by Major，2024 年 ACS，2026 年发布；早期职业阶段为 22–27 岁。部分数值交叉核对：[BigCat Deep Research：Choosing a Major](https://hub.cissychen.com/deep-research/choosing-a-major-deep.en.html)（检索摘要）、[RecentGrads 按专业就业统计](https://www.recentgrads.com/recent-grad-unemployment-by-major)（检索摘要）、[StatRanker](https://statranker.org/education-level/college-majors-with-the-highest-unemployment-rates-2026-ranking/)（检索摘要）及 [Is AI squeezing first jobs?](https://apps.lawrencewu.net/first-jobs/)（检索摘要）。[原图](../assets/us-graduate-major-outcomes-original.webp)署名 @GLBinvestor，题为 Will your degree leave you jobless?，未找到原发布链接或确认转载授权。仓库的中文 SVG 是依据所提供图表的点位进行近似转录、部分示例数值交叉核对后的参考重绘，不是原图或精确数据表；正式数据以纽约联储原表为准。核对日期：2026-12-16。
 
 见[选专业时的就业与收入参考图](../research/overseas-pathways.md#major-outcomes)。
 
